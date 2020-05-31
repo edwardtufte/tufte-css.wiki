@@ -26,3 +26,4 @@ This list previously lived at [issue #26](https://github.com/edwardtufte/tufte-c
  - [mplewis.com](http://mplewis.com) 
  - [mercury.photo](https://mercury.photo/tufte-css-adaptation/)
  - [juliuso.com/](https://juliuso.com/)
+ - [kdheepak](https://blog.kdheepak.com)'s personal blog
