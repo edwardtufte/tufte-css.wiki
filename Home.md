@@ -15,6 +15,7 @@ There are many, many, many projects that integrate Tufte CSS with other tools or
  - a [Jekyll theme](https://github.com/sdruskat/tufte-css-jekyll)
 
 
+
 ## Tufte CSS in the Wild
 This list previously lived at [issue #26](https://github.com/edwardtufte/tufte-css/issues/26), where a number of great personal websites that use Tufte CSS were shared. Feel free to add your site here :)
 
@@ -29,3 +30,4 @@ This list previously lived at [issue #26](https://github.com/edwardtufte/tufte-c
  - [mercury.photo](https://mercury.photo/tufte-css-adaptation/)
  - [juliuso.com/](https://juliuso.com/)
  - [kdheepak](https://blog.kdheepak.com)'s personal blog
+ - [mluiesp](https://mluiesp.com)'s personal web/blog [ES] 
